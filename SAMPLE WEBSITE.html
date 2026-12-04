@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women-Centric Problems in Tamil Nadu | Comparative Research Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6b21a8;      /* Deep Royal Purple / Lotus */
+            --primary-light: #f3e8ff;
+            --secondary: #d97706;    /* Temple Gold / Marigold */
+            --dark: #1e293b;
+            --text: #334155;
+            --bg: #f8fafc;
+            --white: #ffffff;
+            --border: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            background-color: var(--bg);
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--dark);
+        }
+
+        /* Navigation */
+        header {
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #4c1d95 0%, #6b21a8 60%, #9d174d 100%);
+            color: var(--white);
+            padding: 5rem 5%;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 2.6rem;
+            max-width: 900px;
+            margin: 0 auto 1rem;
+            line-height: 1.25;
+        }
+
+        .hero p {
+            max-width: 750px;
+            margin: 0 auto 2rem;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.8rem 1.8rem;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s;
+            cursor: pointer;
+            border: none;
+            font-size: 0.95rem;
+        }
+
+        .btn-primary {
+            background: var(--secondary);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: #b45309;
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 1px solid var(--white);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary);
+        }
+
+        /* Sections */
+        section {
+            padding: 4.5rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-header p {
+            color: #64748b;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        /* Key Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            margin-top: -2.5rem;
+            padding: 0 5%;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .stat-card {
+            background: var(--white);
+            padding: 1.8rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--primary);
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.3rem;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .stat-source {
+            font-size: 0.75rem;
+            color: #94a3b8;
+            margin-top: 0.5rem;
+        }
+
+        /* Interactive Comparison Tool */
+        .comparison-container {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+            border: 1px solid var(--border);
+        }
+
+        .tabs {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 0.7rem 1.5rem;
+            border-radius: 50px;
+            border: 1px solid var(--border);
+            background: var(--bg);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .tab-btn.active {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+
+        .compare-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .compare-grid {
+                grid-template-columns: 1fr;
+            }
+            nav ul {
+                display: none;
+            }
+        }
+
+        .compare-box {
+            padding: 1.8rem;
+            border-radius: 12px;
+            background: var(--bg);
+            border-left: 5px solid var(--primary);
+        }
+
+        .compare-box.village {
+            border-left-color: var(--secondary);
+        }
+
+        .compare-box h3 {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.75rem;
+            padding: 0.25rem 0.7rem;
+            border-radius: 20px;
+            background: var(--primary-light);
+            color: var(--primary);
+        }
+
+        .village .tag {
+            background: #fef3c7;
+            color: #b45309;
+        }
+
+        .compare-box ul {
+            padding-left: 1.2rem;
+        }
+
+        .compare-box li {
+            margin-bottom: 0.6rem;
+        }
+
+        /* AI Workflow */
+        .workflow-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .workflow-card {
+            background: var(--white);
+            padding: 1.8rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        .step-num {
+            display: inline-block;
+            width: 32px;
+            height: 32px;
+            background: var(--primary-light);
+            color: var(--primary);
+            font-weight: 700;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 32px;
+            margin-bottom: 1rem;
+        }
+
+        /* SDG Badges */
+        .sdg-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .sdg-pill {
+            background: var(--white);
+            border: 1px solid var(--border);
+            padding: 0.8rem 1.2rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sdg-pill.primary-sdg {
+            background: #ef4444;
+            color: white;
+            border-color: #ef4444;
+        }
+
+        /* Survey Banner */
+        .survey-box {
+            background: var(--primary-light);
+            border-radius: 16px;
+            padding: 3rem;
+            text-align: center;
+            border: 1px solid #d8b4fe;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: #cbd5e1;
+            padding: 3.5rem 5% 2rem;
+            margin-top: 3rem;
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #334155;
+        }
+
+        .footer-grid h4 {
+            color: var(--white);
+            margin-bottom: 1rem;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 1.5rem;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span>✦</span> AI Careers for Women • LinkedIn Fellowship
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#problem">Overview</a></li>
+                <li><a href="#compare">City vs. Urban Village</a></li>
+                <li><a href="#ai-solution">AI Methodology</a></li>
+                <li><a href="#sdgs">SDGs</a></li>
+                <li><a href="#survey">Survey</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="badge">Social Development / Gender Studies • Tamil Nadu, India</div>
+        <h1>Women-Centric Problems in Tamil Nadu: Urban Cities vs. Urban Villages</h1>
+        <p>An AI-assisted comparative research initiative bridging the policy gap between dense metropolitan wards and rapidly expanding urban-fringe settlements.</p>
+        <div class="hero-btns">
+            <a href="#compare" class="btn btn-primary">Explore Comparative Framework</a>
+            <a href="#survey" class="btn btn-outline">Participate in Bilingual Survey</a>
+        </div>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-number">53.4%</div>
+            <div class="stat-label">Women (15–49) Anaemic</div>
+            <div class="stat-source">NFHS-5 Tamil Nadu</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">61.6% vs 81.6%</div>
+            <div class="stat-label">Rural vs. Urban Sanitation</div>
+            <div class="stat-source">NFHS-5 Household Coverage</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">92.0%</div>
+            <div class="stat-label">Women Operating Bank Accounts</div>
+            <div class="stat-source">NFHS-5 Financial Inclusion</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">74.3%</div>
+            <div class="stat-label">Girls' Attendance (Ages 15–17)</div>
+            <div class="stat-source">Down from 96.9% (Ages 6–14)</div>
+        </div>
+    </div>
+
+    <section id="problem">
+        <div class="section-header">
+            <h2>Why Compare Urban Cities & Urban Villages?</h2>
+            <p>Most government schemes and datasets classify regions strictly as "Urban" or "Rural"—leaving women in transitional peri-urban villages overlooked.</p>
+        </div>
+        <div class="workflow-grid">
+            <div class="workflow-card">
+                <h3>The Policy Blind Spot</h3>
+                <p>Villages absorbed into the fringes of Chennai, Coimbatore, and Madurai face rapid urbanisation without matching civic infrastructure, creating confusion over eligibility for rural vs. urban welfare schemes.</p>
+            </div>
+            <div class="workflow-card">
+                <h3>Invisible Under-Reporting</h3>
+                <p>Administrative crime statistics (NCRB/SCRB) capture only registered cases, missing everyday perceptions of street safety, workplace harassment, and time poverty.</p>
+            </div>
+            <div class="workflow-card">
+                <h3>Evidence-Based Action</h3>
+                <p>By pairing secondary datasets with bilingual primary surveys, this project builds a ranked priority list for municipal corporations, panchayats, NGOs, and Self-Help Groups.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="compare">
+        <div class="section-header">
+            <h2>Comparative Research Framework</h2>
+            <p>Select a dimension below to compare the distinct challenges faced by women in both settings.</p>
+        </div>
+        <div class="comparison-container">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="showDomain('safety', this)">Safety & Mobility</button>
+                <button class="tab-btn" onclick="showDomain('sanitation', this)">Health & Sanitation</button>
+                <button class="tab-btn" onclick="showDomain('employment', this)">Employment & Schemes</button>
+            </div>
+            <div id="comparison-content" class="compare-grid"></div>
+        </div>
+    </section>
+
+    <section id="ai-solution">
+        <div class="section-header">
+            <h2>4-Layer AI-Assisted Research Workflow</h2>
+            <p>Combining responsible AI tools with human verification to turn raw data into actionable policy briefs.</p>
+        </div>
+        <div class="workflow-grid">
+            <div class="workflow-card">
+                <span class="step-num">1</span>
+                <h3>Literature & Data Synthesis</h3>
+                <p>Using <strong>NotebookLM, Elicit, and Consensus</strong> to extract and cross-check indicators from NFHS-5, Census, PLFS, and TN SCRB reports.</p>
+            </div>
+            <div class="workflow-card">
+                <span class="step-num">2</span>
+                <h3>Bilingual Survey Design</h3>
+                <p>Using <strong>Claude & Google Forms</strong> to draft, translate, and culturally adapt questionnaires into Tamil and English for field deployment.</p>
+            </div>
+            <div class="workflow-card">
+                <span class="step-num">3</span>
+                <h3>Cleaning & Theme Coding</h3>
+                <p>Using <strong>Excel, Power BI, and AI text analysis</strong> to clean anonymised responses, quantify gaps, and code open-ended feedback.</p>
+            </div>
+            <div class="workflow-card">
+                <span class="step-num">4</span>
+                <h3>Policy Briefs & Dashboards</h3>
+                <p>Using <strong>Power BI & Canva</strong> to visualise setting-specific problem rankings while maintaining strict researcher verification.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="sdgs">
+        <div class="section-header">
+            <h2>UN Sustainable Development Goals Alignment</h2>
+            <p>Directly advancing SDG 5 alongside six interconnected development targets.</p>
+        </div>
+        <div class="sdg-grid">
+            <div class="sdg-pill primary-sdg">★ SDG 5: Gender Equality (Primary)</div>
+            <div class="sdg-pill">SDG 3: Good Health & Well-being</div>
+            <div class="sdg-pill">SDG 4: Quality Education</div>
+            <div class="sdg-pill">SDG 6: Clean Water & Sanitation</div>
+            <div class="sdg-pill">SDG 8: Decent Work & Economic Growth</div>
+            <div class="sdg-pill">SDG 10: Reduced Inequalities</div>
+            <div class="sdg-pill">SDG 11: Sustainable Cities & Communities</div>
+        </div>
+    </section>
+
+    <section id="survey">
+        <div class="survey-box">
+            <h2>Contribute Your Voice (English / தமிழ்)</h2>
+            <p style="max-width: 650px; margin: 1rem auto 1.8rem;">
+                Are you a woman residing in a city ward or an urban-fringe village in Tamil Nadu? Share your experiences on safety, public transport, sanitation, and scheme access. All responses are 100% anonymised.
+            </p>
+            <button class="btn btn-primary" onclick="alert('Demo Link: Replace this button action with your live Google Form URL!')">Launch Bilingual Survey Form</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h4>Project Details</h4>
+                <p><strong>Title:</strong> Women-Centric Problems in Tamil Nadu, India: A Comparative Analysis of Urban Cities and Urban Villages</p>
+                <p style="margin-top: 0.5rem;"><strong>Initiative:</strong> AI Careers for Women • LinkedIn Fellowship (Microsoft, LinkedIn, Edunet, SAP)</p>
+            </div>
+            <div>
+                <h4>Principal Researcher</h4>
+                <p><strong>Dr. Roseline Bincy P M</strong><br>
+                Assistant Professor, School of Commerce<br>
+                Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology</p>
+                <p style="margin-top: 0.5rem;"><strong>Project Guide:</strong> Ms. Uma Maheswari</p>
+            </div>
+            <div>
+                <h4>Contact & Ethics</h4>
+                <p>Email: drroselinebincypm@veltech.edu.in</p>
+                <p>Phone: +91 91766 81813</p>
+                <p style="margin-top: 0.5rem; font-size: 0.85rem;">All primary survey data is collected with informed consent and strict anonymisation protocols.</p>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Research Portal • Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology
+        </div>
+    </footer>
+
+    <script>
+        const domainData = {
+            safety: {
+                city: {
+                    title: "Urban Cities (e.g., Chennai, Coimbatore, Madurai)",
+                    tag: "Dense Metropolitan Wards",
+                    points: [
+                        "High congestion and last-mile commute harassment during late work shifts.",
+                        "Greater CCTV and police help-desk visibility, though workplace and cyber harassment remain under-reported.",
+                        "Better access to free city bus networks, offset by overcrowding during peak hours."
+                    ]
+                },
+                village: {
+                    title: "Urban Villages (Peri-Urban Fringe Settlements)",
+                    tag: "Transitional Fringe Zones",
+                    points: [
+                        "Poorly lit approach roads and isolated stretches between bus stops and residential pockets.",
+                        "Infrequent feeder bus connectivity increasing reliance on expensive private autos or walking after dark.",
+                        "Lower local awareness and physical distance from One Stop Centres and police women-help desks."
+                    ]
+                }
+            },
+            sanitation: {
+                city: {
+                    title: "Urban Cities (e.g., Chennai, Coimbatore, Madurai)",
+                    tag: "Dense Metropolitan Wards",
+                    points: [
+                        "Higher baseline household sanitation coverage (81.6% urban average in TN).",
+                        "Challenges center around maintenance of public toilets in commercial zones and slum pockets.",
+                        "Access to tertiary healthcare facilities, though anaemia remains prevalent across income groups."
+                    ]
+                },
+                village: {
+                    title: "Urban Villages (Peri-Urban Fringe Settlements)",
+                    tag: "Transitional Fringe Zones",
+                    points: [
+                        "Infrastructure lag closer to rural baselines (61.6% basic sanitation coverage).",
+                        "Inconsistent piped water supply and drainage issues due to rapid unplanned construction.",
+                        "Limited nearby primary health centres (PHCs) equipped for regular maternal and anaemia screening."
+                    ]
+                }
+            },
+            employment: {
+                city: {
+                    title: "Urban Cities (e.g., Chennai, Coimbatore, Madurai)",
+                    tag: "Dense Metropolitan Wards",
+                    points: [
+                        "Broader formal and service-sector job opportunities alongside working women's hostels.",
+                        "High cost of living and childcare constraints contributing to severe time poverty.",
+                        "Clearer administrative classification for urban municipal welfare schemes."
+                    ]
+                },
+                village: {
+                    title: "Urban Villages (Peri-Urban Fringe Settlements)",
+                    tag: "Transitional Fringe Zones",
+                    points: [
+                        "Concentration in informal, unorganised, or peri-urban industrial/construction labour.",
+                        "Ambiguity in scheme eligibility—falling between rural panchayat and urban municipal guidelines.",
+                        "Strong Self-Help Group (SHG) networks requiring targeted credit linkage and digital literacy."
+                    ]
+                }
+            }
+        };
+
+        function showDomain(domain, btnElement) {
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            if (btnElement) {
+                btnElement.classList.add('active');
+            }
+
+            const data = domainData[domain];
+            const container = document.getElementById('comparison-content');
+
+            container.innerHTML = `
+                <div class="compare-box">
+                    <h3>${data.city.title} <span class="tag">${data.city.tag}</span></h3>
+                    <ul>
+                        ${data.city.points.map(p => `<li>${p}</li>`).join('')}
+                    </ul>
+                </div>
+                <div class="compare-box village">
+                    <h3>${data.village.title} <span class="tag">${data.village.tag}</span></h3>
+                    <ul>
+                        ${data.village.points.map(p => `<li>${p}</li>`).join('')}
+                    </ul>
+                </div>
+            `;
+        }
+
+        window.onload = () => {
+            showDomain('safety', document.querySelector('.tab-btn'));
+        };
+    </script>
+</body>
+</html>
